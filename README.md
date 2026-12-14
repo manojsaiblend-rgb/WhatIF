@@ -1,44 +1,59 @@
 # WHATIF
 
-WHATIF is a Ren'Py visual novel about a new student's first day at college. Small choices shape Monty's confidence, friendships, and the way he sees the day.
+**Every choice creates a different possibility.**
 
-## Run from source
+## About the Game
 
-1. Install the Ren'Py 8 SDK from [renpy.org](https://www.renpy.org/).
+WHATIF is a choice-based visual novel that explores how everyday decisions can shape experiences, relationships, and opportunities.
+
+The story follows Monty, a student entering a new college environment, navigating unfamiliar situations, friendships, and the challenges of stepping outside his comfort zone.
+
+Every choice matters. Even seemingly small decisions can influence character interactions, change the direction of the story, and lead to different outcomes.
+
+The current demo features **three possible endings**, each reflecting the consequences of the player's decisions throughout the journey.
+
+## Key Features
+
+- Choice-based storytelling where every decision matters.
+- Three possible endings in the current demo.
+- Branching narrative with different interactions and outcomes.
+- Character-driven storytelling and relationship development.
+- Atmospheric visuals and background music.
+- Replayability through different choices and story paths.
+
+## Gameplay
+
+1. Follow Monty's journey through his first college experiences.
+2. Read the dialogue and interact with different characters.
+3. Make decisions when choices appear.
+4. Experience the consequences of your decisions.
+5. Replay the game to explore different paths and endings.
+
+## Platform and Technology
+
+- **Game Engine:** Ren'Py
+- **Genre:** Choice-Based Visual Novel
+- **Platform:** Windows
+- **Language:** English
+
+## How to Run
+
+### Windows Build
+
+1. Download the Windows build package.
+2. Extract the ZIP file.
+3. Open the extracted folder.
+4. Run `WHATIF.exe` to start the game.
+
+### Running from Source
+
+1. Download and install the Ren'Py SDK.
 2. Clone or download this repository.
-3. Open the Ren'Py Launcher, add this project folder if it is not listed, select **What Happens**, and click **Launch Project**.
+3. Open the project using the Ren'Py Launcher.
+4. Select WHATIF and click Launch Project.
 
-The project source is in `game/`. The quiz is in `game/quiz.rpy`; story flow and screens are in `game/script.rpy` and `game/screens.rpy`.
+## Project Information
 
-## Build the Windows submission
+Developed for the **CMRIT Game for Good 2026 Hackathon**.
 
-1. Open the project in the Ren'Py Launcher.
-2. Select **Build Distributions**.
-3. Select the Windows distribution and start the build.
-4. Zip the complete Windows distribution folder produced by Ren'Py. Include the executable and every supporting file in that folder; do not submit only the `.exe`.
-5. Upload that ZIP as the Windows game package and provide this source repository as the GitHub repository.
-
-The build has not been generated yet. Run the game and Ren'Py's lint check before creating the final package.
-
-## Dependencies, AI, and backend
-
-- Requires the Ren'Py 8 runtime. A built Windows distribution includes the runtime needed to launch the game.
-- No server, network service, or backend is used.
-- No AI model is included or called. Typed replies are classified locally by a deterministic keyword and response-length helper in `game/script.rpy`.
-- Quiz questions and response lines are authored in `game/quiz.rpy`; they do not require an external model.
-- `game/libs/` contains no third-party packages.
-- The sunset scene looks for an optional licensed audio file at `game/audio/binary_sunset.ogg`. If it is absent, the game skips the music cue without failing.
-
-## Demo video
-
-A gameplay video is required for submission. See [SUBMISSION_CHECKLIST.md](SUBMISSION_CHECKLIST.md) for a suggested recording outline. Record the game itself after building and checking it; a script or screenshot is not a substitute for the video.
-
-## Submission status
-
-- [x] Ren'Py source project and local setup instructions documented.
-- [x] Runtime dependencies, AI/model use, and backend status documented.
-- [ ] Run the project and Ren'Py lint check.
-- [ ] Build and inspect the Windows distribution.
-- [ ] Record and review the gameplay demonstration video.
-- [ ] Create/push the GitHub repository and add its URL to the submission.
-- [ ] Confirm the final package and video open on a second Windows machine, ideally an Intel AI PC.
+**WHATIF — Every choice matters. Every decision leads somewhere.**
